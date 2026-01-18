@@ -73,7 +73,7 @@ void handleEvent(){
 }
 
 // a function used to run the event this holds the behaviour of the event(what the event should perfrom when it is in this particular state)
-void runEvent(){
+void runState(){
   switch(currentState){
     case CLOCK_MODE:
       Serial.printf("%02d:%02d:%02d\n",hrs,mins,sec);
