@@ -1,4 +1,4 @@
-# 🕐 ClockSystem — My ESP32 Real-Time Clock with State Machine
+# ClockSystem — My ESP32 Real-Time Clock with State Machine
 
 > *A project I built to understand hardware timers, ISRs, event queues, and finite state machines on the ESP32 using Arduino.*
 
